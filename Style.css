@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #0F172A;
+}
+
+.centerLayout{
+    margin-top: 70px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: #1C1F2B;
+    height: 520px;
+    width: 380px;
+    border-radius: 16px;
+    border: 1px solid white;
+}
+
+.header{
+    padding: 20px;
+    display: flex;
+    justify-content: right;
+    margin-top: 40px;
+}
+button{
+    margin-left: 10px;
+    box-shadow: -7px -7px 3px #2B2F3E;
+}
+input{
+    padding: 22px;
+    color: white;
+    font-weight: bold;
+    height: 50px;
+    width: 100%;
+    border: none;
+    background-color: transparent;
+    font-size: 50px;
+    text-align: right;
+}
+input::placeholder{
+    color: white;
+    border: none;
+}
+#operators{
+    color: #3FB950;
+
+}
+#Equal{
+    background-color: #F78166;
+}
+.main{
+    padding: 10px;
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap:10px;
+}
+
+.calcBtn{
+    border-radius: 50%;
+    height: 60px;
+    width: 70px;
+    font-size: 18px;
+    color: white;
+    font-weight: bold;
+    border: 2px solid #2C2C2C;
+    background-color: transparent;
+    cursor: pointer;
+}
+
